@@ -14,7 +14,7 @@ function lab(l){return "Unit "+l.u+" · Lesson "+l.ln}function sl(l){return "U"+
 function clampN(x){return Math.min(NL,Math.max(1,parseInt(x,10)||1))}
 var STICK=["bench","book","camel","camera","compass","dallah","dhow","dye","easel","falcon","fort","headphones","lantern","loom","magnifier","medal","mic","mosque","museum","palm","pearl","pen","robot","sadu","satellite","stamp","tablet","tower","towers","traffic","trophy","vase"];
 var STK={1:["dates","fish","salad","bottle","burger","soda","lunchbox","legumes","trainers","brain","dna","scale","olive","yoghurt","apple","poster"],2:["solar","turbine","recycle","bulb","plug","meter","thermo","landfill","ship","tshirt","phone","cup","jar","bag","compost","factory"]};STK[3]=STICK;var BACK={1:"salad",2:"recycle",3:"sadu"};
-var CREDIT='<bdi dir="rtl">مديرة المدرسة: أ. شريفة الصقر</bdi> &nbsp;·&nbsp; <bdi dir="rtl">إعداد: أ. بروج م. شعيب</bdi>';
+var CREDIT='<bdi dir="rtl">المديرة: أ. شريفة الصقر</bdi> &nbsp;·&nbsp; <bdi dir="rtl">إعداد: أ. بروج م. شعيب</bdi>';
 var player=new Audio(), playingBtn=null;
 function playAu(id,btn){
   if(playingBtn&&playingBtn===btn&&!player.paused){player.pause();btn.classList.remove("on");btn.innerHTML=ic("volume-2",16);return}
