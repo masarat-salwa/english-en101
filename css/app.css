@@ -317,3 +317,22 @@ textarea{width:100%;border:1.5px solid var(--bd);border-radius:12px;padding:10px
 .vwrap{display:flex;justify-content:center;margin:12px 0 4px}
 .vwrap video{display:block;width:100%;max-width:480px;aspect-ratio:1/1;height:auto;border-radius:18px;background:#0b1220;cursor:pointer}
 @media (max-width:600px){.vwrap video{max-width:100%;border-radius:14px}}
+
+/* Book Hub, QR notice, glossary line */
+.qrn{display:flex;gap:14px;align-items:flex-start;border:1.5px solid var(--m);background:#fff8f0;border-radius:14px;padding:14px;margin-bottom:16px;max-width:100%;box-sizing:border-box}
+.qrn .qri{flex:0 0 auto;color:var(--m)}
+.qrn p{margin:6px 0 8px;line-height:1.55;overflow-wrap:anywhere}
+.qrn .btn{margin-top:10px}
+.kw small.gl{display:block;opacity:.75;font-size:12px;margin:2px 0;overflow-wrap:anywhere}
+.hubw{max-width:1100px;margin:0 auto;padding:12px 14px 30px;box-sizing:border-box}
+.hubc{margin:14px 0}
+.hubc h3{margin:0 0 4px}
+.hubc ul{padding-left:20px;line-height:1.6;margin:10px 0}
+.hubc li{margin:4px 0;overflow-wrap:anywhere}
+.hubc .bar2 .btn{margin:4px 6px 4px 0}
+.wbl{display:grid;gap:8px;margin-top:10px}
+.wbi{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;border:1px solid var(--bd);background:#fff;border-radius:12px;padding:10px 12px;font:inherit;cursor:pointer;min-height:44px}
+.wbi span{flex:1;min-width:0;overflow-wrap:anywhere}
+.wbi b{white-space:nowrap;color:var(--m)}
+.lc.gp{margin-top:12px;max-width:420px}
+@media (max-width:600px){.qrn{flex-direction:column}}
